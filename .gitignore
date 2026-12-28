@@ -1,0 +1,9 @@
+.env
+.env.*
+*.key
+.claude/settings.local.json
+node_modules/
+dist/
+build/
+*.log
+test-shot.png
